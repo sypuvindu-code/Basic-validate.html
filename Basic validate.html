@@ -1,0 +1,40 @@
+<html>
+<body>
+
+<form onsubmit="return validate()">
+Name: <input type="text" id="n"><br>
+Email: <input type="text" id="e"><br>
+Phone: <input type="text" id="p"><br>
+Message: <textarea id="m"></textarea><br>
+<p id="err" style="color:red;"></p>
+<button>Submit</button>
+</form>
+
+<script>
+function validate(){
+let n=document.getElementById("n").value;
+let e=document.getElementById("e").value;
+let p=document.getElementById("p").value;
+let m=document.getElementById("m").value;
+
+if(n==""||e==""||p==""||m==""){
+document.getElementById("err").innerText="Fill all fields";
+return false;
+}
+if(!e.includes("@")){
+document.getElementById("err").innerText="Invalid email";
+return false;
+}
+alert("Submitted");
+return true;
+}
+</script>
+
+</body>
+</html>
+
+Output:
+Name: ____Vindi_______
+Email: _______bca@2023gmail.com_____
+Phone: ________4567934457____
+Message: _Hi___________
